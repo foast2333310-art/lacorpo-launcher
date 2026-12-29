@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/foast2333310-art/lacorpo-launcher/releases/download/V1.2.0/LaCorpoLauncher.exe",
-  "sha256": "870f1d3873c7df3a89dd72364074c7ade7a41b60689ffd664f7512cf3a2ddf94",
-  "signature": "+/J5ygEuK5Bu/1b3J1Qou42YVbG/TF6HCjUO6FKZZYMwejINI8ogqJEMx3ed/RKXRAOCDcHBQeVK77mgfSxNDQ==",
-  "notes": "Version 1.2.0 : fond animé, thèmes Néon RP et Corporate, animations, badges et fiche joueur, sons, mode compact, icônes de statut."
+  "version": "1.3.0",
+  "url": "https://github.com/foast2333310-art/lacorpo-launcher/releases/download/V1.3.0/LaCorpoLauncher.exe",
+  "sha256": "8e3406b353cbb20e9bf3cdca4ddbee8e63f3e7231ad5811d6a2c8d450b2362e4",
+  "signature": "MliK75jf4l1LyBnigXBR0x/dVy59Lmp/+GP9I/VdcImnfT260IXxmFONXtgguhwpMPu0dv2pE03u93VoIj+aCA==",
+  "notes": "Historique joueur, demande d'aide, correction du nom RP"
 }
