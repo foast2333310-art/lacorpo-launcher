@@ -1,7 +1,7 @@
 {
   "version": "1.3.1",
   "url": "https://github.com/foast2333310-art/lacorpo-launcher/releases/download/V1.3.1/LaCorpoLauncher.exe",
-  "sha256": "8e3406b353cbb20e9bf3cdca4ddbee8e63f3e7231ad5811d6a2c8d450b2362e4",
-  "signature": "MliK75jf4l1LyBnigXBR0x/dVy59Lmp/+GP9I/VdcImnfT260IXxmFONXtgguhwpMPu0dv2pE03u93VoIj+aCA==",
-  "notes": "Historique joueur, demande d'aide, correction du nom RP"
+  "sha256": "ebecbef58baddd1900c4d37c91e92dc51e8a326808f1b2193fd8db23f8f23612",
+  "signature": "HTgRkBOdrEKW2UiEFOhEzYRTzXu4iftTdszdjbJrJmRm4UINvsZcaZtNMCXkuwIEGB1sgu+LjQdC/2esjHEhDA==",
+  "notes": "Correction des noms RP : le launcher lit players.json directement, les noms ne reviennent plus à Player"
 }
