@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "url": "https://github.com/foast2333310-art/lacorpo-launcher/releases/download/v1.1.0/LaCorpoLauncher.exe",
+  "url": "https://github.com/foast2333310-art/lacorpo-launcher/releases/download/V1.1.0/LaCorpoLauncher.exe",
   "sha256": "78cbf540e3d64ee92edd16f79c49a90b83b84f7879bb5c61ca0c1fed04f0283a",
   "signature": "GQb7aEPVPdEMH+kPMylEamjaAkEEPEaRFhHOtnMv6wX8dgRZxdT8bEQv6EBLEpv+5VCaOfI6+PSqjQ+VbWHzBw==",
   "notes": "Version 1.1.0 : sidebar, voyant, sauvegardes automatiques, avertissements, thème jour/nuit, icônes."
